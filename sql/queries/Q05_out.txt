@@ -1,0 +1,4 @@
+performer_id	performer_name	performer_type	total_performances
+6	Dua Lipa	Artist	3
+7	Shawn Mendes	Artist	2
+9	Coldplay	Band	2

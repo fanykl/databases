@@ -1,0 +1,4 @@
+genre1	genre2	appearances
+Classical	Electronic	6
+Blues	Electronic	5
+Disco	EDM	5

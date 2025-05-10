@@ -1,0 +1,5 @@
+genre_name	year1	year2	performance_count
+Electronic	2020	2021	3
+Funk	2020	2021	3
+R&B	2022	2023	3
+Reggaeton	2018	2019	3

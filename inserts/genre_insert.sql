@@ -1,0 +1,28 @@
+INSERT INTO Genre (genre_name, image_url, image_description)VALUES
+('Pop', 'https://upload.wikimedia.org/wikipedia/commons/e/e9/Pop_music_icon.png', 'Genre focused on catchy melodies and mainstream appeal.'),
+('Rock', 'https://upload.wikimedia.org/wikipedia/commons/4/41/Rock_music_symbol.png', 'Energetic genre with guitars, drums, and raw vocals.'),
+('Hip Hop', 'https://upload.wikimedia.org/wikipedia/commons/d/d7/HipHopMusicIcon.png', 'Rhythmic music with rap vocals and beats.'),
+('R&B', 'https://upload.wikimedia.org/wikipedia/commons/a/ae/R%26B_Icon.png', 'Smooth, soulful music style with emotional vocals.'),
+('Jazz', 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Jazz_saxophone_icon.png', 'Improvisational genre featuring brass and swing.'),
+('Classical', 'https://upload.wikimedia.org/wikipedia/commons/f/f7/Classical_music_icon.png', 'Orchestral music with traditional instruments.'),
+('Electronic', 'https://upload.wikimedia.org/wikipedia/commons/6/65/Electronic_music_icon.png', 'Synth-driven genre covering techno, EDM, etc.'),
+('EDM', 'https://upload.wikimedia.org/wikipedia/commons/8/85/EDM_icon.png', 'Electronic Dance Music with beats and drops.'),
+('Reggaeton', 'https://upload.wikimedia.org/wikipedia/commons/e/ea/Reggaeton_Icon.png', 'Latin genre mixing reggae and hip hop.'),
+('Latin Pop', 'https://upload.wikimedia.org/wikipedia/commons/f/f4/Latin_music_icon.png', 'Pop music with Latin rhythms and Spanish lyrics.'),
+('Soul', 'https://upload.wikimedia.org/wikipedia/commons/6/68/Soul_music_icon.png', 'Emotive genre mixing gospel, R&B and blues.'),
+('Blues', 'https://upload.wikimedia.org/wikipedia/commons/3/34/Blues_guitar_icon.png', 'Root of modern music with slow grooves and heartfelt lyrics.'),
+('Funk', 'https://upload.wikimedia.org/wikipedia/commons/1/12/Funk_music_icon.png', 'Groovy basslines, tight drums, upbeat vibes.'),
+('Grunge', 'https://upload.wikimedia.org/wikipedia/commons/0/04/Grunge_music_icon.png', 'Alternative rock subgenre from Seattle in the 90s.'),
+('Hard Rock', 'https://upload.wikimedia.org/wikipedia/commons/5/5c/Hard_rock_icon.png', 'Loud guitars and powerful vocals.'),
+('Metal', 'https://upload.wikimedia.org/wikipedia/commons/d/d0/Heavy_metal_icon.png', 'Intense, distorted sound with aggressive lyrics.'),
+('Trap', 'https://upload.wikimedia.org/wikipedia/commons/8/8e/Trap_music_icon.png', 'Modern hip hop subgenre with hi-hats and 808s.'),
+('Indie', 'https://upload.wikimedia.org/wikipedia/commons/7/7b/Indie_music_icon.png', 'Independent music across alternative and pop styles.'),
+('Alternative', 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Alternative_rock_icon.png', 'Broad category of non-mainstream rock and pop.'),
+('Opera', 'https://upload.wikimedia.org/wikipedia/commons/2/21/Opera_icon.png', 'Dramatic vocal performances with orchestral accompaniment.'),
+('Gospel', 'https://upload.wikimedia.org/wikipedia/commons/2/26/Gospel_music_icon.png', 'Religious and uplifting musical style.'),
+('Dancehall', 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Dancehall_icon.png', 'Jamaican genre with fast rhythms and toasting.'),
+('Punk', 'https://upload.wikimedia.org/wikipedia/commons/4/41/Punk_rock_icon.png', 'Fast, raw, anti-establishment rock music.'),
+('Disco', 'https://upload.wikimedia.org/wikipedia/commons/0/01/Disco_ball_icon.png', '1970s genre with danceable beats and funk roots.'),
+('Country', 'https://upload.wikimedia.org/wikipedia/commons/4/42/Country_music_icon.png', 'Southern US genre with storytelling and acoustic instruments.');
+
+

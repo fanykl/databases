@@ -1,0 +1,5 @@
+visitor_id	event_year	total_events
+3	2018	4
+4	2018	4
+1	2023	5
+2	2023	5

@@ -1,0 +1,6 @@
+visitor_id	visitor_first_name	visitor_last_name	performer_name	total_score
+84	Ginger	Ellerington	Adele	13
+123	Meredithe	Mariyushkin	Ariana Grande	10
+122	Sara	McCurt	Pink Floyd	10
+146	Sal	Mayler	Celine Dion	10
+101	Jenda	Saill	Justin Bieber	9

@@ -1,0 +1,14 @@
+performer_id	performer_name	performer_type	continents_participated
+3	Lady Gaga	Artist	4
+8	Adele	Artist	4
+24	Kanye West	Artist	4
+4	Ariana Grande	Artist	3
+5	Pink Floyd	Band	3
+6	AC/DC	Band	3
+6	Dua Lipa	Artist	3
+7	Metallica	Band	3
+15	Celine Dion	Artist	3
+17	Michael Jackson	Artist	3
+22	Eminem	Artist	3
+33	Maluma	Artist	3
+39	Mariah Carey	Artist	3

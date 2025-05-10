@@ -1,0 +1,28 @@
+INSERT INTO Band_Genre (band_id, genre_id, image_url, image_description) VALUES
+(1, 14, 'https://example.com/band_1_genre_14.jpg', 'Band 1 performing in genre 14.'),
+(1, 19, 'https://example.com/band_1_genre_19.jpg', 'Band 1 performing in genre 19.'),
+(2, 8, 'https://example.com/band_2_genre_8.jpg', 'Band 2 performing in genre 8.'),
+(2, 19, 'https://example.com/band_2_genre_19.jpg', 'Band 2 performing in genre 19.'),
+(3, 7, 'https://example.com/band_3_genre_7.jpg', 'Band 3 performing in genre 7.'),
+(3, 6, 'https://example.com/band_3_genre_6.jpg', 'Band 3 performing in genre 6.'),
+(3, 12, 'https://example.com/band_3_genre_12.jpg', 'Band 3 performing in genre 12.'),
+(4, 18, 'https://example.com/band_4_genre_18.jpg', 'Band 4 performing in genre 18.'),
+(4, 13, 'https://example.com/band_4_genre_13.jpg', 'Band 4 performing in genre 13.'),
+(4, 17, 'https://example.com/band_4_genre_17.jpg', 'Band 4 performing in genre 17.'),
+(5, 3, 'https://example.com/band_5_genre_3.jpg', 'Band 5 performing in genre 3.'),
+(5, 25, 'https://example.com/band_5_genre_25.jpg', 'Band 5 performing in genre 25.'),
+(6, 10, 'https://example.com/band_6_genre_10.jpg', 'Band 6 performing in genre 10.'),
+(6, 4, 'https://example.com/band_6_genre_4.jpg', 'Band 6 performing in genre 4.'),
+(6, 11, 'https://example.com/band_6_genre_11.jpg', 'Band 6 performing in genre 11.'),
+(7, 9, 'https://example.com/band_7_genre_9.jpg', 'Band 7 performing in genre 9.'),
+(7, 21, 'https://example.com/band_7_genre_21.jpg', 'Band 7 performing in genre 21.'),
+(8, 14, 'https://example.com/band_8_genre_14.jpg', 'Band 8 performing in genre 14.'),
+(8, 7, 'https://example.com/band_8_genre_7.jpg', 'Band 8 performing in genre 7.'),
+(8, 12, 'https://example.com/band_8_genre_12.jpg', 'Band 8 performing in genre 12.'),
+(9, 17, 'https://example.com/band_9_genre_17.jpg', 'Band 9 performing in genre 17.'),
+(9, 2, 'https://example.com/band_9_genre_2.jpg', 'Band 9 performing in genre 2.'),
+(10, 24, 'https://example.com/band_10_genre_24.jpg', 'Band 10 performing in genre 24.'),
+(10, 8, 'https://example.com/band_10_genre_8.jpg', 'Band 10 performing in genre 8.'),
+(10, 6, 'https://example.com/band_10_genre_6.jpg', 'Band 10 performing in genre 6.');
+
+

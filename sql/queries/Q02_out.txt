@@ -1,0 +1,10 @@
+performer_id	performer_name	genre_name	performer_type	participated_in_festival
+26	Billie Eilish	Rock	Artist	No
+10	Bruce Springsteen	Rock	Artist	No
+11	Elvis Presley	Rock	Artist	No
+22	Eminem	Rock	Artist	Yes
+35	Gwen Stefani	Rock	Artist	No
+29	Jennifer Lopez	Rock	Artist	No
+33	Maluma	Rock	Artist	Yes
+16	Taylor Swift	Rock	Artist	No
+9	Coldplay	Rock	Band	No

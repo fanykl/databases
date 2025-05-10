@@ -1,0 +1,35 @@
+performer_id	performer_name	performer_type	total_performances	max_perf
+1	Beyonce	Artist	3	8
+21	Travis Scott	Artist	3	8
+22	Eminem	Artist	3	8
+6	Dua Lipa	Artist	3	8
+15	Celine Dion	Artist	3	8
+30	Enrique Iglesias	Artist	3	8
+17	Michael Jackson	Artist	3	8
+33	Maluma	Artist	3	8
+4	Led Zeppelin	Band	3	8
+2	Ed Sheeran	Artist	2	8
+5	Justin Bieber	Artist	2	8
+7	Shawn Mendes	Artist	2	8
+9	Rihanna	Artist	2	8
+10	Bruce Springsteen	Artist	2	8
+11	Elvis Presley	Artist	2	8
+23	Drake	Artist	2	8
+31	George Michael	Artist	2	8
+34	Christina Aguilera	Artist	2	8
+3	Queen	Band	2	8
+9	Coldplay	Band	2	8
+12	Bob Dylan	Artist	1	8
+13	Stevie Wonder	Artist	1	8
+14	Elton John	Artist	1	8
+16	Taylor Swift	Artist	1	8
+19	Madonna	Artist	1	8
+20	Shakira	Artist	1	8
+29	Jennifer Lopez	Artist	1	8
+32	Andrea Bocelli	Artist	1	8
+25	Katy Perry	Artist	1	8
+35	Gwen Stefani	Artist	1	8
+40	Harry Styles	Artist	1	8
+1	The Beatles	Band	1	8
+27	Post Malone	Artist	1	8
+8	Nirvana	Band	1	8
