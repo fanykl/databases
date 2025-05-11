@@ -28,6 +28,7 @@ This semester assignment involves designing, implementing, and testing a MySQL d
    mysql -u root -p pu < sql/Q01.sql > sql/Q01_out.txt
 
 ## 4. Folder Structure
+```text
 /diagrams
   ├─ er.drawio.pdf
   └─ relational.drawio.pdf
@@ -40,6 +41,7 @@ This semester assignment involves designing, implementing, and testing a MySQL d
 
 /docs
   └─ report.pdf         # Detailed report with screenshots & query plans
+ ```
 
   ## 5. Implementation Assumptions
 - Each ticket may only be resold by its original owner.
