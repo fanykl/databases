@@ -1,63 +1,60 @@
 # Pulse University Festival Database
 
-## 1. Επισκόπηση έργου  
-Αυτή η εξαμηνιαία εργασία περιλαμβάνει τον σχεδιασμό, την υλοποίηση και τη δοκιμή μιας βάσης δεδομένων σε MySQL για τη διαχείριση του Pulse University Festival, ενός διεθνούς μουσικού φεστιβάλ. Καλύπτει:  
+## 1. Project Overview 
+This semester assignment involves designing, implementing, and testing a MySQL database to manage the Pulse University Festival, an international music festival. It includes:  
 - **ER & Relational diagrams** (draw.io)  
 - **DDL & DML scripts** (`install.sql`, `load.sql`)  
 - **Triggers**, **Stored Procedures** (resale matching, validations, queue processing)  
-- **15 αναλυτικά ερωτήματα** Q01–Q15 με εκτέλεση και αποθήκευση αποτελεσμάτων  
+- **15 queries** Q01–Q15 with execution and result storage
 
-## 2. Προαπαιτούμενα  
+## 2. Prerequisites  
 - MySQL 8.0  
 - MySQL CLI (`mysql`, `mysqldump`)  
 - Git για version control  
 
-## 3. Εγκατάσταση & Εκκίνηση  
+## 3. Installation & Startup
 
-1. **Δημιουργία σχήματος**  
+1. **Create the schema**  
    ```bash
    mysql -u root -p < sql/install.sql
 
-2. **Φόρτωση δεδομένων**  
+2. **Load the data**  
    ```bash
    mysql -u root -p pu < sql/load.sql
 
-3. **Εκτέλεση ερωτημάτων** 
-   Για κάθε ζητούμενο (πχ Q01):
+3. **Run queries** 
+   For each query (e.g., Q01):
    ```bash
    mysql -u root -p pu < sql/Q01.sql > sql/Q01_out.txt
 
-## 4. Δομή φακέλων
+## 4. Folder Structure
 /diagrams
   ├─ er.drawio.pdf
   └─ relational.drawio.pdf
 
 /sql
   ├─ install.sql       # DDL schema, constraints, indexes, triggers, procedures
-  ├─ load.sql          # INSERT δείγματος δεδομένων
+  ├─ load.sql          # INSERT sample data
   ├─ Q01.sql … Q15.sql
   └─ Q01_out.txt … Q15_out.txt
 
 /docs
-  └─ report.pdf        # Αναλυτική αναφορά με screenshots & query plans
+  └─ report.pdf         # Detailed report with screenshots & query plans
 
-/code 
-  └─ python script για data generation
+  ## 5. Implementation Assumptions
+- Each ticket may only be resold by its original owner.
 
-  ## 5. Παραδοχές υλοποίησης
-- Κάθε εισιτήριο μπορεί να μεταπωληθεί μόνο από τον αρχικό κάτοχο.
+- Seller/buyer queues are implemented FIFO via triggers & procedures.
 
-- Οι ουρές πωλητών/αγοραστών υλοποιούνται FIFO μέσω triggers & procedures.
+- Reviews can only be submitted by holders whose ticket_state = 'used'.
 
-- Οι αξιολογήσεις υποβάλλονται μόνο από holders με ticket_state = 'used'.
+- All diagrams were designed in draw.io and exported to PDF.
 
-- Όλα τα διαγράμματα σχεδιάστηκαν σε draw.io και εξάχθηκαν σε PDF.
+- Every ticket—regardless of state (used, unused, resold)—has already been paid for, so all contribute to the festival’s total revenue.
 
-- Κάθε εισιτήριο — ανεξαρτήτως αν χρησιμοποιήθηκε ή όχι (used, unused, resold) — έχει ήδη πληρωθεί, επομένως όλα συνεισφέρουν στα συνολικά έσοδα του φεστιβάλ.
+## 6. Team
 
-## 6. Ομάδα
-
-Φανή Καλογιάννη el21829
-Αικατερίνη Μπακρατσά el21876
-Αλεξάνδρα Μωραϊτάκη el21047
+- Fani Kalogianni (el21829)
+- Aikaterini Bakratsa (el21876)
+- Alexandra Moraitaki (el21047)
 
