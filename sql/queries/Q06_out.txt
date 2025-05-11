@@ -1,0 +1,6 @@
+performance_id	performer_name	avg_interpretation	avg_sound_light	avg_stage_presence	avg_organization	avg_overall
+102	Pink Floyd	2.0000	2.0000	1.0000	5.0000	5.0000
+98	Travis Scott	4.0000	5.0000	4.0000	4.0000	4.0000
+25	Rihanna	2.0000	2.0000	3.0000	2.0000	2.0000
+100	Shakira	2.0000	4.0000	4.0000	5.0000	1.0000
+103	Kanye West	5.0000	5.0000	4.0000	3.0000	1.0000
